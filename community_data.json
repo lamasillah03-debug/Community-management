@@ -1,0 +1,14 @@
+{
+    "members": {
+        "1": {
+            "member_id": "1",
+            "name": "Lamarana Bah",
+            "email": "Lama@gmail.com",
+            "phone": "076453243",
+            "join_date": "2026-05-05",
+            "events_registered": []
+        }
+    },
+    "events": {},
+    "announcements": {}
+}
